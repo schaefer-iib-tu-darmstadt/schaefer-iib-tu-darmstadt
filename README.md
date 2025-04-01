@@ -1,13 +1,13 @@
 👋 Hi there! I'm Nils.
 
-- Research Associate @ Technical University of Darmstadt
+- Doctoral Candidate @ Technical University of Darmstadt
 
 👀 Interests
-- machine learning  in civil engineering
+- Machine Learning/Deep Learning in Engineering
 
 🌱 Currently Learning
-- Advanced Python
-- C#
+- Graph and Retrieval Deep Learning
+- Hybrid AI
   
 🌐 Connect with Me
 LinkedIn: [Nils' LinkedIn](https://www.linkedin.com/in/nils-sch%C3%A4fer-5a4848233/)
