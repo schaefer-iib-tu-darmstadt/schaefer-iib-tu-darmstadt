@@ -6,8 +6,8 @@
 - Machine Learning/Deep Learning in Engineering
 
 🌱 Currently Learning
-- Graph and Retrieval Deep Learning
-- Hybrid AI
+- Graph and Geometric Deep Learning
+- Hybrid AI, RAG & Agents
   
 🌐 Connect with Me
 LinkedIn: [Nils' LinkedIn](https://www.linkedin.com/in/nils-sch%C3%A4fer-5a4848233/)
