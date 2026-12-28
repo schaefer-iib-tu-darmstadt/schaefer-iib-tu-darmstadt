@@ -16,7 +16,7 @@ My PhD is about reliable AI for code compliance checking in civil engineering.
 ### 📄 Publications
 - [Multi-task GNN surrogate for reinforced concrete predimensioning](https://doi.org/10.3390/buildings16132605), Buildings 2026
 - [Orchestrated RAG with visual verification for compliance checking](https://doi.org/10.2139/ssrn.6617698), preprint 2026 ([code](https://github.com/schaefer-iib-tu-darmstadt/ravv_code_compliance))
-- [Data-driven predimensioning with GNNs](https://doi.org/10.1007/978-3-031-87364-5_15), ICCCBE 2024
+- [Data-driven predimensioning with GNNs](https://tubiblio.ulb.tu-darmstadt.de/154957/), ICCCBE 2024
 
 ### 🔬 Research project
 - [HyProTwin](https://www.iib.tu-darmstadt.de/forschung_iib/forschungsprojekte_iib/aktuelle/hyprotwin/hyprotwin_iib.en.jsp): digital twins for waterway infrastructure
