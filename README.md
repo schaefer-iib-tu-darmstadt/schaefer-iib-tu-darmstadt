@@ -9,7 +9,7 @@ My PhD is about reliable AI for code compliance checking in civil engineering.
 - Neurosymbolic AI
 
 ### 🏆 Hackathons & awards
-- **1st place**, Autodesk neuralCAD-Edit, ASME IDETC-CIE Hackathon 2026: agent harness for CAD editing ([code](https://github.com/schaefer-iib-tu-darmstadt/IDETC26-Hackathon-Autodesk-neuralCAD-Edit), [news](https://www.iib.tu-darmstadt.de/institut_iib/aktuelles_iib/news_details_333504.en.jsp), [all teams](https://event.asme.org/IDETC-CIE-2026/Program/Autodesk))
+- **1st place**, [Autodesk neuralCAD-Edit](https://autodeskailab.github.io/neuralCAD-Edit/), ASME IDETC-CIE Hackathon 2026: agent harness for CAD editing ([code](https://github.com/schaefer-iib-tu-darmstadt/IDETC26-Hackathon-Autodesk-neuralCAD-Edit), [news](https://www.iib.tu-darmstadt.de/institut_iib/aktuelles_iib/news_details_333504.en.jsp), [all teams](https://event.asme.org/IDETC-CIE-2026/Program/Autodesk))
 - **2nd place**, [DesignQA](https://design-qa.github.io/), ASME IDETC-CIE Hackathon 2025: RAG for engineering rulebooks ([code](https://github.com/schaefer-iib-tu-darmstadt/design_qa_hackathon))
 - **Master's thesis awards 2024:** [Auf IT gebaut](https://www.rkw-kompetenzzentrum.de/innovation/blog-1/preisverleihung-der-wettbewerbsrunde-2024/) (1st place, civil engineering), [BIM Award Hessen](https://bim-cluster-hessen.com/award/) (1st place), [Karl-Heinz Lust Innovation Prize](https://www.thm.de/site/en/college/campus/current/from-teaching-and-research/four-award-winning-ideas-for-the-future.html)
 
